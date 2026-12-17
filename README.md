@@ -104,7 +104,7 @@ Other commands:
 ```sh
 yarn build   # production build
 yarn start   # serve the production build
-yarn test    # round trip tests for the conversion code (node --test)
+yarn test    # 16 tests for the conversion code (node --test)
 ```
 
 ## Limits
@@ -121,6 +121,7 @@ yarn test    # round trip tests for the conversion code (node --test)
   started on Next.js 10, which no longer builds on current Node.js.
 - [fast-png](https://github.com/image-js/fast-png) to write and read the PNG.
   It gives the exact bytes back, which drawing to a canvas does not guarantee.
+- Plain CSS modules with a dark theme. No UI library.
 
 ## License
 

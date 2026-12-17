@@ -7,7 +7,9 @@ const Header = () => {
         <Head>
             <title>File2PNG</title>
             <meta name="description" content="Convert any file to image" />
-            <link rel="icon" href="/favicon.ico" />
+            <meta name="color-scheme" content="dark" />
+            <meta name="theme-color" content="#07090d" />
+            <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
         </Head>
     )
 }

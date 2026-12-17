@@ -8,7 +8,8 @@ const Title = () => {
       </h1>
 
             <p className={styles.description}>
-                Get started by uploading a file
+                Get started by uploading a file. Its bytes become the pixels of a PNG,
+                and the PNG can be turned back into the same file.
       </p>
         </>
     )

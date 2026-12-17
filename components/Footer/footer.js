@@ -1,17 +1,13 @@
-
-import Image from 'next/image'
 import styles from '../../styles/Home.module.css'
 
 const Footer = () => {
     return (
-    <><span className={styles.logo}>
-        <Image src="/favicon.ico" alt="" width={72} height={16} />
-        </span>
-        Nishad Aherrao
-        <span className={styles.logo}>
-        <Image src="/favicon.ico" alt="" width={72} height={16} />
-        </span>
-        </>)
+        <>
+            <span>Nishad Aherrao</span>
+            <a href="https://github.com/nishad10/File2PNGWeb">Source</a>
+            <a href="https://dev.to/nishad10/steganography-folder-image-5d0m">How it works</a>
+        </>
+    )
 }
 
 export default Footer
